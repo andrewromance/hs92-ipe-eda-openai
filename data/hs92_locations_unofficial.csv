@@ -1,0 +1,282 @@
+location_id,code,name_short_en,level,parent_id
+4,AFG,Afghanistan,country,34
+8,ALB,Albania,country,39
+10,ATA,Antarctica,country,1
+12,DZA,Algeria,country,15
+16,ASM,American Samoa,country,61
+20,AND,Andorra,country,39
+24,AGO,Angola,country,202
+28,ATG,Antigua and Barbuda,country,419
+31,AZE,Azerbaijan,country,145
+32,ARG,Argentina,country,419
+36,AUS,Australia,country,53
+40,AUT,Austria,country,155
+44,BHS,Bahamas,country,419
+48,BHR,Bahrain,country,145
+50,BGD,Bangladesh,country,34
+51,ARM,Armenia,country,145
+52,BRB,Barbados,country,419
+56,BEL,Belgium,country,155
+58,BEL,Belgium-Luxembourg (former),country,155
+60,BMU,Bermuda,country,21
+64,BTN,Bhutan,country,34
+68,BOL,Bolivia,country,419
+70,BIH,Bosnia and Herzegovina,country,39
+72,BWA,Botswana,country,202
+74,BVT,Bouvet Island,country,419
+76,BRA,Brazil,country,419
+84,BLZ,Belize,country,419
+86,IOT,British Indian Ocean Territory,country,202
+90,SLB,Solomon Islands,country,54
+92,VGB,Virgin Islands (British),country,419
+96,BRN,Brunei Darussalam,country,35
+100,BGR,Bulgaria,country,151
+104,MMR,Myanmar,country,35
+108,BDI,Burundi,country,202
+112,BLR,Belarus,country,151
+116,KHM,Cambodia,country,35
+120,CMR,Cameroon,country,202
+124,CAN,Canada,country,21
+132,CPV,Cabo Verde,country,202
+136,CYM,Cayman Islands,country,419
+140,CAF,Central African Republic,country,202
+144,LKA,Sri Lanka,country,34
+148,TCD,Chad,country,202
+152,CHL,Chile,country,419
+156,CHN,China,country,30
+158,TWN,Taiwan,country,30
+162,CXR,Christmas Island,country,53
+166,CCK,Cocos (Keeling) Islands,country,53
+170,COL,Colombia,country,419
+174,COM,Comoros,country,202
+175,MYT,Mayotte,country,202
+178,COG,Congo,country,202
+180,COD,"Congo, Democratic Republic of the",country,202
+184,COK,Cook Islands,country,61
+188,CRI,Costa Rica,country,419
+191,HRV,Croatia,country,39
+192,CUB,Cuba,country,419
+196,CYP,Cyprus,country,145
+203,CZE,Czechia,country,151
+204,BEN,Benin,country,202
+208,DNK,Denmark,country,154
+212,DMA,Dominica,country,419
+214,DOM,Dominican Republic,country,419
+218,ECU,Ecuador,country,419
+222,SLV,El Salvador,country,419
+226,GNQ,Equatorial Guinea,country,202
+231,ETH,Ethiopia,country,202
+232,ERI,Eritrea,country,202
+233,EST,Estonia,country,154
+234,FRO,Faroe Islands,country,154
+238,FLK,Falkland Islands (Malvinas),country,419
+239,SGS,South Georgia and the South Sandwich Islands,country,419
+242,FJI,Fiji,country,54
+246,FIN,Finland,country,154
+248,ALA,Åland Islands,country,154
+250,FRA,France,country,155
+254,GUF,French Guiana,country,419
+258,PYF,French Polynesia,country,61
+260,ATF,French Southern Territories,country,202
+262,DJI,Djibouti,country,202
+266,GAB,Gabon,country,202
+268,GEO,Georgia,country,145
+270,GMB,Gambia,country,202
+275,PSE,"Palestine, State of",country,145
+276,DEU,Germany,country,155
+288,GHA,Ghana,country,202
+292,GIB,Gibraltar,country,39
+296,KIR,Kiribati,country,57
+300,GRC,Greece,country,39
+304,GRL,Greenland,country,21
+308,GRD,Grenada,country,419
+312,GLP,Guadeloupe,country,419
+316,GUM,Guam,country,57
+320,GTM,Guatemala,country,419
+324,GIN,Guinea,country,202
+328,GUY,Guyana,country,419
+332,HTI,Haiti,country,419
+334,HMD,Heard Island and McDonald Islands,country,53
+336,VAT,Holy See,country,39
+340,HND,Honduras,country,419
+344,HKG,Hong Kong,country,30
+348,HUN,Hungary,country,151
+352,ISL,Iceland,country,154
+356,IND,India,country,34
+360,IDN,Indonesia,country,35
+364,IRN,Iran,country,34
+368,IRQ,Iraq,country,145
+372,IRL,Ireland,country,154
+376,ISR,Israel,country,145
+380,ITA,Italy,country,39
+384,CIV,Côte d'Ivoire,country,202
+388,JAM,Jamaica,country,419
+392,JPN,Japan,country,30
+398,KAZ,Kazakhstan,country,143
+400,JOR,Jordan,country,145
+404,KEN,Kenya,country,202
+408,PRK,"Korea, Democratic People's Republic of",country,30
+410,KOR,"Korea, Republic of",country,30
+414,KWT,Kuwait,country,145
+417,KGZ,Kyrgyzstan,country,143
+418,LAO,Lao People's Democratic Republic,country,35
+422,LBN,Lebanon,country,145
+426,LSO,Lesotho,country,202
+428,LVA,Latvia,country,154
+430,LBR,Liberia,country,202
+434,LBY,Libya,country,15
+438,LIE,Liechtenstein,country,155
+440,LTU,Lithuania,country,154
+442,LUX,Luxembourg,country,155
+446,MAC,Macao,country,30
+450,MDG,Madagascar,country,202
+454,MWI,Malawi,country,202
+458,MYS,Malaysia,country,35
+462,MDV,Maldives,country,34
+466,MLI,Mali,country,202
+470,MLT,Malta,country,39
+474,MTQ,Martinique,country,419
+478,MRT,Mauritania,country,202
+480,MUS,Mauritius,country,202
+484,MEX,Mexico,country,419
+490,OAS,"Other Asia, nes",country,30
+492,MCO,Monaco,country,155
+496,MNG,Mongolia,country,30
+498,MDA,Moldova,country,151
+499,MNE,Montenegro,country,39
+500,MSR,Montserrat,country,419
+504,MAR,Morocco,country,15
+508,MOZ,Mozambique,country,202
+512,OMN,Oman,country,145
+516,NAM,Namibia,country,202
+520,NRU,Nauru,country,57
+524,NPL,Nepal,country,34
+528,NLD,Netherlands,country,155
+530,ANT,Netherlands Antilles (former),country,419
+531,CUW,Curaçao,country,419
+533,ABW,Aruba,country,419
+534,SXM,Sint Maarten (Dutch part),country,419
+535,BES,"Bonaire, Sint Eustatius and Saba",country,419
+540,NCL,New Caledonia,country,54
+548,VUT,Vanuatu,country,54
+554,NZL,New Zealand,country,53
+558,NIC,Nicaragua,country,419
+562,NER,Niger,country,202
+566,NGA,Nigeria,country,202
+570,NIU,Niue,country,61
+574,NFK,Norfolk Island,country,53
+578,NOR,Norway,country,154
+580,MNP,Northern Mariana Islands,country,57
+581,UMI,United States Minor Outlying Islands,country,57
+583,FSM,Micronesia (Federated States of),country,57
+584,MHL,Marshall Islands,country,57
+585,PLW,Palau,country,57
+586,PAK,Pakistan,country,34
+591,PAN,Panama,country,419
+598,PNG,Papua New Guinea,country,54
+600,PRY,Paraguay,country,419
+604,PER,Peru,country,419
+608,PHL,Philippines,country,35
+612,PCN,Pitcairn,country,61
+616,POL,Poland,country,151
+620,PRT,Portugal,country,39
+624,GNB,Guinea-Bissau,country,202
+626,TLS,Timor-Leste,country,35
+630,PRI,Puerto Rico,country,419
+634,QAT,Qatar,country,145
+638,REU,Réunion,country,202
+642,ROU,Romania,country,151
+643,RUS,Russian Federation,country,151
+646,RWA,Rwanda,country,202
+652,BLM,Saint Barthélemy,country,419
+654,SHN,"Saint Helena, Ascension and Tristan da Cunha",country,202
+659,KNA,Saint Kitts and Nevis,country,419
+660,AIA,Anguilla,country,419
+662,LCA,Saint Lucia,country,419
+663,MAF,Saint Martin (French part),country,419
+666,SPM,Saint Pierre and Miquelon,country,21
+670,VCT,Saint Vincent and the Grenadines,country,419
+674,SMR,San Marino,country,39
+678,STP,Sao Tome and Principe,country,202
+682,SAU,Saudi Arabia,country,145
+686,SEN,Senegal,country,202
+688,SRB,Serbia,country,39
+690,SYC,Seychelles,country,202
+694,SLE,Sierra Leone,country,202
+702,SGP,Singapore,country,35
+703,SVK,Slovakia,country,151
+704,VNM,Viet Nam,country,35
+705,SVN,Slovenia,country,39
+706,SOM,Somalia,country,202
+710,ZAF,South Africa,country,202
+716,ZWE,Zimbabwe,country,202
+724,ESP,Spain,country,39
+728,SSD,South Sudan,country,202
+729,SDN,Sudan,country,15
+732,ESH,Western Sahara,country,15
+736,SDN,Sudan (former),country,15
+740,SUR,Suriname,country,419
+744,SJM,Svalbard and Jan Mayen,country,154
+748,SWZ,Eswatini,country,202
+752,SWE,Sweden,country,154
+756,CHE,Switzerland,country,155
+760,SYR,Syrian Arab Republic,country,145
+762,TJK,Tajikistan,country,143
+764,THA,Thailand,country,35
+768,TGO,Togo,country,202
+772,TKL,Tokelau,country,61
+776,TON,Tonga,country,61
+780,TTO,Trinidad and Tobago,country,419
+784,ARE,United Arab Emirates,country,145
+788,TUN,Tunisia,country,15
+792,TUR,Türkiye,country,145
+795,TKM,Turkmenistan,country,143
+796,TCA,Turks and Caicos Islands,country,419
+798,TUV,Tuvalu,country,61
+800,UGA,Uganda,country,202
+804,UKR,Ukraine,country,151
+807,MKD,North Macedonia,country,39
+818,EGY,Egypt,country,15
+826,GBR,United Kingdom,country,154
+831,GGY,Guernsey,country,154
+832,JEY,Jersey,country,154
+833,IMN,Isle of Man,country,154
+834,TZA,"Tanzania, United Republic of",country,202
+838,FRE,Free Zones,country,1
+839,SPE,Special Categories,country,1
+840,USA,United States of America,country,21
+850,VIR,Virgin Islands (U.S.),country,419
+854,BFA,Burkina Faso,country,202
+858,URY,Uruguay,country,419
+860,UZB,Uzbekistan,country,143
+862,VEN,Venezuela,country,419
+876,WLF,Wallis and Futuna,country,61
+882,WSM,Samoa,country,61
+887,YEM,Yemen,country,145
+891,SCG,Serbia and Montenegro (former),country,39
+894,ZMB,Zambia,country,202
+899,UNS,Unspecified,country,1
+999,ANS,"Areas, nes",country,1
+2,AFR,Africa,region,1
+9,OCE,Oceania,region,1
+19,AME,Americas,region,1
+142,ASI,Asia,region,1
+150,EUR,Europe,region,1
+15,NAF,Northern Africa,subregion,2
+21,NAM,Northern America,subregion,19
+30,EAS,Eastern Asia,subregion,142
+34,SAS,Southern Asia,subregion,142
+35,SEA,South-eastern Asia,subregion,142
+39,SEU,Southern Europe,subregion,150
+53,ANZ,Australia and New Zealand,subregion,9
+54,MEL,Melanesia,subregion,9
+57,MIC,Micronesia,subregion,9
+61,POL,Polynesia,subregion,9
+143,CAS,Central Asia,subregion,142
+145,WAS,Western Asia,subregion,142
+151,EEU,Eastern Europe,subregion,150
+154,NEU,Northern Europe,subregion,150
+155,WEU,Western Europe,subregion,150
+202,SSA,Sub-Saharan Africa,subregion,2
+419,LAC,Latin America and the Caribbean,subregion,19
+1,WLD,World,world,
