@@ -221,4 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Manual Additions
+.DS_Store
 .Rhistory
