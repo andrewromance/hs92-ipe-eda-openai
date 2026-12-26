@@ -1,4 +1,8 @@
-# utils.py
+"""
+utils.py
+
+Helper functions and variables
+"""
 
 import pandas as pd
 import numpy as np
