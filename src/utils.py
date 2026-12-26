@@ -162,13 +162,13 @@ technologyComponents = [
     ]
 
 techCriticalProducts = [
-    '8105', # Cobalt mattes and other intermediate products of cobalt metallurgy; unwrought cobalt, powders, and articles
-    '2603', # Copper ores and concentrates
-    '7403', # Refined copper and copper alloys, unwrought (cathodes, wire bars, billets, ingots)
-    '2846', # Compounds, inorganic or organic, of rare-earth metals, yttrium, or scandium
-    '2615', # Niobium (columbium), tantalum, vanadium or zirconium ores and concentrates
-    '8112', # Beryllium, chromium, germanium, vanadium, gallium, hafnium, indium, niobium (columbium), rhenium, and thallium (unwrought, powders, articles, waste/scrap)
-    '7110' # Platinum (including palladium, rhodium, iridium, osmium, and ruthenium), unwrought, semi-manufactured, or powder
+    '8105',
+    '2603',
+    '7403',
+    '2846',
+    '2615',
+    '8112',
+    '7110'
     ]
 
 nonEnergyProducts = []
