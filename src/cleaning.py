@@ -34,3 +34,44 @@ bilateralClean = bilateralClean[~(bilateralClean['partner_iso3_code'] == 'ANS')]
 # Removal of data with unidentifiable product code
 unilateralClean = unilateralClean[~(unilateralClean['product_hs92_code'] == '9999')]
 unilateralClean = unilateralClean[~(unilateralClean['product_hs92_code'] == 'XXXX')]
+
+# Update select country names
+unilateral['country_id'] = (
+    unilateral['country_id']
+    .str.replace(r'(?i).*congo, democratic republic of the.*','Dem. Rep. of the Congo',regex=True)
+    .str.replace(r'(?i).*viet nam.*','Vietnam',regex=True)
+    .str.replace(r'(?i).*palestine, state of.*','Palestine',regex=True)
+    .str.replace(r'(?i).*holy see.*','The Vatican',regex=True)
+    .str.replace(r'(?i).*côte.*','Ivory Coast',regex=True)
+    .str.replace(r'(?i).*korea, republic of.*','South Korea',regex=True)
+    .str.replace(r'(?i).*korea, democratic.*','North Korea',regex=True)
+    .str.replace(r'(?i).*lao people.*','Laos',regex=True)
+    .str.replace(r'(?i).*syrian arab republic.*','Syria',regex=True)
+    .str.replace(r'(?i).*tanzania, united republic of.*','Tanzania',regex=True)
+)
+bilateral['country_id'] = (
+    bilateral['country_id']
+    .str.replace(r'(?i).*congo, democratic republic of the.*','Dem. Rep. of the Congo',regex=True)
+    .str.replace(r'(?i).*viet.*','Vietnam',regex=True)
+    .str.replace(r'(?i).*palestine, state of.*','Palestine',regex=True)
+    .str.replace(r'(?i).*holy see.*','The Vatican',regex=True)
+    .str.replace(r'(?i).*côte.*','Ivory Coast',regex=True)
+    .str.replace(r'(?i).*korea, republic of.*','South Korea',regex=True)
+    .str.replace(r'(?i).*korea, democratic.*','North Korea',regex=True)
+    .str.replace(r'(?i).*lao people.*','Laos',regex=True)
+    .str.replace(r'(?i).*syrian arab republic.*','Syria',regex=True)
+    .str.replace(r'(?i).*tanzania, united republic of.*','Tanzania',regex=True)
+)
+bilateral['partner_country_id'] = (
+    bilateral['partner_country_id']
+    .str.replace(r'(?i).*congo, democratic republic of the.*','Dem. Rep. of the Congo',regex=True)
+    .str.replace(r'(?i).*viet.*','Vietnam',regex=True)
+    .str.replace(r'(?i).*palestine, state of.*','Palestine',regex=True)
+    .str.replace(r'(?i).*holy see.*','The Vatican',regex=True)
+    .str.replace(r'(?i).*côte.*','Ivory Coast',regex=True)
+    .str.replace(r'(?i).*korea, republic of.*','South Korea',regex=True)
+    .str.replace(r'(?i).*korea, democratic.*','North Korea',regex=True)
+    .str.replace(r'(?i).*lao people.*','Laos',regex=True)
+    .str.replace(r'(?i).*syrian arab republic.*','Syria',regex=True)
+    .str.replace(r'(?i).*tanzania, united republic of.*','Tanzania',regex=True)
+)
