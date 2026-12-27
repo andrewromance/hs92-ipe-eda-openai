@@ -6,9 +6,6 @@ Helper functions and variables
 
 import pandas as pd
 import numpy as np
-import matplotlib.pyplot as plt
-import seaborn as sns
-import openai as OpenAI
 
 from cleaning import unilateralClean as unilateral
 from cleaning import bilateralClean as bilateral
