@@ -7,8 +7,8 @@ Helper functions and variables
 import pandas as pd
 import numpy as np
 
-from cleaning import unilateralClean as unilateral
-from cleaning import bilateralClean as bilateral
+from src.cleaning import unilateralClean as unilateral
+from src.cleaning import bilateralClean as bilateral
 
 allCountries = set()
 for countryId in unilateral['country_id'].unique():
