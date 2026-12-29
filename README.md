@@ -1,7 +1,7 @@
 # hs92-ipe-eda-openai
-# Examining Global Trade: Exploratory Data Analysis and LLM-Integrated International Political Economy Hypothesis Generation (HS92, 1995-2024)
+## Examining Global Trade: Exploratory Data Analysis and LLM-Integrated International Political Economy Hypothesis Generation (HS92, 1995-2024)
 
-## 1. Introduction
+### 1. Introduction
 
 **Project Description:**
 
@@ -21,7 +21,7 @@ This project examines patterns in global trade from 1995 to 2024 using HS92 unil
 - Trade rerouting and supply-chain localization following tariffs and sanctions.
 - LLM reliability in hypothesis generation and data interpretation.
 
-## 2. Repository Structure
+### 2. Repository Structure
 
 - `notebook.ipynb`: Exploratory data analysis, data visualizations, and LLM integration.
 - `src/cleaning.py`: Data loading and cleaning.
@@ -29,7 +29,7 @@ This project examines patterns in global trade from 1995 to 2024 using HS92 unil
 - `data/`: Supporting datasets and lookup tables.
 - `LICENSE.md`: Project license.
 
-## 3. Getting Started
+### 3. Getting Started
 
 **Clone the repository:**
 
@@ -62,7 +62,7 @@ jupyter notebook
 
 Open `notebook.ipynb` to explore the project. The required datasets are automatically loaded and cleaned through `src/cleaning.py`.
 
-## 4. License
+### 4. License
 
 This project's original material is licensed under the Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0) license. See [LICENSE.md](LICENSE.md) for details.
 
