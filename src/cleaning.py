@@ -36,7 +36,7 @@ unilateralClean = unilateralClean[~(unilateralClean['product_hs92_code'] == '999
 unilateralClean = unilateralClean[~(unilateralClean['product_hs92_code'] == 'XXXX')]
 
 # Update select country names
-unilateral['country_id'] = (
+unilateralClean['country_id'] = (
     unilateral['country_id']
     .str.replace(r'(?i).*congo, democratic republic of the.*','Dem. Rep. of the Congo',regex=True)
     .str.replace(r'(?i).*viet nam.*','Vietnam',regex=True)
@@ -49,7 +49,7 @@ unilateral['country_id'] = (
     .str.replace(r'(?i).*syrian arab republic.*','Syria',regex=True)
     .str.replace(r'(?i).*tanzania, united republic of.*','Tanzania',regex=True)
 )
-bilateral['country_id'] = (
+bilateralClean['country_id'] = (
     bilateral['country_id']
     .str.replace(r'(?i).*congo, democratic republic of the.*','Dem. Rep. of the Congo',regex=True)
     .str.replace(r'(?i).*viet.*','Vietnam',regex=True)
@@ -62,7 +62,7 @@ bilateral['country_id'] = (
     .str.replace(r'(?i).*syrian arab republic.*','Syria',regex=True)
     .str.replace(r'(?i).*tanzania, united republic of.*','Tanzania',regex=True)
 )
-bilateral['partner_country_id'] = (
+bilateralClean['partner_country_id'] = (
     bilateral['partner_country_id']
     .str.replace(r'(?i).*congo, democratic republic of the.*','Dem. Rep. of the Congo',regex=True)
     .str.replace(r'(?i).*viet.*','Vietnam',regex=True)
