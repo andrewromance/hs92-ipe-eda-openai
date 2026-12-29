@@ -227,3 +227,6 @@ __MACOSX/
 .DS_Store
 ._*
 .Rhistory
+.env
+.env.*
+!.env.example
