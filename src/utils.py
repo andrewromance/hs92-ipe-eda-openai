@@ -64,7 +64,7 @@ africanCountries = [
     'South Africa',
     'South Sudan',
     'Sudan',
-    'Tanzania',
+    'Tanzania, United Republic of',
     'Togo',
     'Tunisia',
     'Uganda',
